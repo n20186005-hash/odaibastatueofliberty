@@ -22,7 +22,7 @@
     "toggleTheme": "Design wechseln"
   },
   "nonprofitBanner": {
-    "text": "Dies ist ein unabhängiger, gemeinnütziger Reiseführer, zusammengestellt von begeisterten Reisenden, mit dem Ziel, Ihnen die objektivsten Hinweise für den Besuch der Freiheitsstatue Odaiba zu geben."
+    "text": "Dies ist ein unabhängiger Reiseführer, zusammengestellt von begeisterten Reisenden, mit dem Ziel, Ihnen die objektivsten Hinweise für den Besuch der Freiheitsstatue Odaiba zu geben."
   },
   "mission": {
     "title": "Unsere Mission",
@@ -199,14 +199,14 @@
   },
   "footer": {
     "siteName": "Freiheitsstatue Odaiba",
-    "rights": "© 2026 Freiheitsstatue Odaiba — Unabhängiger, gemeinnütziger Besucherguide. Alle Rechte vorbehalten.",
+    "rights": "© 2026 Freiheitsstatue Odaiba — Unabhängiger Besucherguide. Alle Rechte vorbehalten.",
     "legalLinksTitle": "Datenschutz & Rechtliches",
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookie-Einstellungen",
     "officialResourcesTitle": "Offizielle Quellen & Referenzen",
     "mapsLabel": "Google Maps →",
-    "disclaimer": "Dies ist ein unabhängiges, gemeinnütziges Besucherinformationsprojekt. Wir stehen in keiner Verbindung zu Behörden oder offiziellen Institutionen."
+    "disclaimer": "Dies ist ein unabhängiges Besucherinformationsprojekt. Wir stehen in keiner Verbindung zu Behörden oder offiziellen Institutionen."
   },
   "faq": {
     "title": "Häufig gestellte Fragen",

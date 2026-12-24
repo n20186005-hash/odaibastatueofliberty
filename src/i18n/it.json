@@ -22,7 +22,7 @@
     "toggleTheme": "Cambia tema"
   },
   "nonprofitBanner": {
-    "text": "Questa è una guida indipendente e senza scopo di lucro, realizzata da viaggiatori appassionati, con l'obiettivo di offrirti i consigli più obiettivi per visitare la Statua della Libertà Odaiba."
+    "text": "Questa è una guida indipendente, realizzata da viaggiatori appassionati, con l'obiettivo di offrirti i consigli più obiettivi per visitare la Statua della Libertà Odaiba."
   },
   "mission": {
     "title": "La nostra missione",
@@ -199,14 +199,14 @@
   },
   "footer": {
     "siteName": "Statua della Libertà Odaiba",
-    "rights": "© 2026 Statua della Libertà Odaiba — Guida indipendente senza scopo di lucro. Tutti i diritti riservati.",
+    "rights": "© 2026 Statua della Libertà Odaiba — Guida indipendente. Tutti i diritti riservati.",
     "legalLinksTitle": "Privacy e condizioni",
     "privacy": "Informativa sulla privacy",
     "terms": "Termini di servizio",
     "cookies": "Impostazioni cookie",
     "officialResourcesTitle": "Fonti e riferimenti ufficiali",
     "mapsLabel": "Google Maps →",
-    "disclaimer": "Questo è un progetto informativo indipendente e senza scopo di lucro. Non siamo affiliati ad alcun ente pubblico o istituzione ufficiale."
+    "disclaimer": "Questo è un progetto informativo indipendente. Non siamo affiliati ad alcun ente pubblico o istituzione ufficiale."
   },
   "faq": {
     "title": "Domande frequenti",

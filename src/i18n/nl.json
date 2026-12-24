@@ -22,7 +22,7 @@
     "toggleTheme": "Thema wisselen"
   },
   "nonprofitBanner": {
-    "text": "Dit is een onafhankelijke, non-profit reisgids samengesteld door enthousiaste reizigers, met als doel u het meest objectieve advies te geven voor een bezoek aan het Vrijheidsbeeld Odaiba."
+    "text": "Dit is een onafhankelijke reisgids samengesteld door enthousiaste reizigers, met als doel u het meest objectieve advies te geven voor een bezoek aan het Vrijheidsbeeld Odaiba."
   },
   "mission": {
     "title": "Onze missie",
@@ -199,14 +199,14 @@
   },
   "footer": {
     "siteName": "Vrijheidsbeeld Odaiba",
-    "rights": "© 2026 Vrijheidsbeeld Odaiba — Onafhankelijke non-profit bezoekersgids. Alle rechten voorbehouden.",
+    "rights": "© 2026 Vrijheidsbeeld Odaiba — Onafhankelijke bezoekersgids. Alle rechten voorbehouden.",
     "legalLinksTitle": "Privacy & voorwaarden",
     "privacy": "Privacybeleid",
     "terms": "Algemene voorwaarden",
     "cookies": "Cookie-instellingen",
     "officialResourcesTitle": "Officiële bronnen & referenties",
     "mapsLabel": "Google Maps →",
-    "disclaimer": "Dit is een onafhankelijk, non-profit informatieproject voor bezoekers. Wij zijn niet verbonden aan enige overheidsinstantie of officiële instelling."
+    "disclaimer": "Dit is een onafhankelijk informatieproject voor bezoekers. Wij zijn niet verbonden aan enige overheidsinstantie of officiële instelling."
   },
   "faq": {
     "title": "Veelgestelde vragen",

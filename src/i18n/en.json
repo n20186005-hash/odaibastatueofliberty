@@ -22,7 +22,7 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is a non-profit, independent guide compiled by enthusiastic travellers, aiming to give you the most objective advice for visiting the Statue of Liberty Odaiba."
+    "text": "This is a independent guide compiled by enthusiastic travellers, aiming to give you the most objective advice for visiting the Statue of Liberty Odaiba."
   },
   "mission": {
     "title": "Our Mission",
@@ -402,7 +402,7 @@
   },
   "footer": {
     "siteName": "Statue of Liberty Odaiba",
-    "rights": "© 2026 Statue of Liberty Odaiba — Independent non-profit visitor guide. All rights reserved.",
+    "rights": "© 2026 Statue of Liberty Odaiba — Independent visitor guide. All rights reserved.",
     "legalLinksTitle": "Privacy & Terms",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -417,7 +417,7 @@
       { "name": "Tokyo Odaiba.net (Waterfront Subcentre)", "url": "https://www.tokyo-odaiba.net/" },
       { "name": "JAPAN TRAVEL (JNTO)", "url": "https://www.japan.travel/" }
     ],
-    "disclaimer": "This is an independent, non-profit visitor information project. We are not affiliated with any government body or official institution."
+    "disclaimer": "This is an independent visitor information project. We are not affiliated with any government body or official institution."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -451,7 +451,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent, non-profit visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This website is an independent visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
@@ -758,7 +758,7 @@
       { "name": "JAPAN TRAVEL (Japan National Tourism Organization, JNTO)", "url": "https://www.japan.travel/", "note": "Regional information for inbound travellers" },
       { "name": "Google Maps, 'Statue of Liberty'", "url": "https://maps.app.goo.gl/XypCJLEZwme5RSjc8", "note": "Map coordinates, rating and reviews (external)" }
     ],
-    "note": "This is an independent, non-profit visitor guide and is not affiliated with any public body or operator. If any detail is inaccurate, please refer to the primary sources above."
+    "note": "This is an independent visitor guide and is not affiliated with any public body or operator. If any detail is inaccurate, please refer to the primary sources above."
   },
   "imageCredits": {
     "title": "Image rights",
